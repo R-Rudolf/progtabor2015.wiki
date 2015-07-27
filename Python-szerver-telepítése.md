@@ -19,6 +19,8 @@
  - Ezt a következő módon tudod kivitelezni:
   - Elindítasz egy parancssort és a következő minta alapján mindegyiket telepíted:
   - `pip install zmq`
+ - A 2.0 verziótól kezdve a szervernek része a webes felület is, amihez a web.py modult kell telepíteni:
+  - `easy_install web.py`
  - Letöltöd a szerver forráskódját:
   - Vagy a git verziókezelő segítségével: `git clone https://github.com/R-Rudolf/progtabor2015.git`
   - Vagy csak egyszerűen letöltöd zip fájlban és kitömöríted: [link](https://github.com/R-Rudolf/progtabor2015/archive/master.zip)
